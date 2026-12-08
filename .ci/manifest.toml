@@ -24,10 +24,6 @@ compiler-inputs = []
 python-version-input = "python-version"
 build-type-input = "python-build-type"
 
-[[trigger-downstream]]
-repo = "ecmwf/earthkit-data"
-ref = "develop"
-
 [matrix.test]
 triggers = ["upstream-change", "rebuild-request"]
 
